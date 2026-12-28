@@ -131,3 +131,7 @@ database, CSV, and JSON files are ignored by Git.
 Development uses AI assistance. Learning and hands-on exercises are documented
 separately from implementation; this repository makes no claims about production
 users, independent authorship, or measured business impact.
+
+## License
+
+[MIT](LICENSE)
